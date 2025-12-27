@@ -1,0 +1,17 @@
+*{
+  
+    margin:0;
+    padding: 0;
+}
+header{
+    background-color: black;
+}
+/*selection*/
+section{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: px;
+    box-shadow: 02px 5px rgb(red, green, blue);
+}
